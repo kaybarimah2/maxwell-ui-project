@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maxwell | Engineering Student</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body>
+  <!-- Background -->
+  <div class="bg-canvas">
+   <div class="grid-overlay"></div>
+   <div class="radial-glow"></div>
+   <svg class="circuit-svg" viewbox="0 0 1200 800" preserveaspectratio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <path class="circuit-path" d="M0 200 H300 V100 H600 V300 H900 V150 H1200" stroke="#00d2ff" stroke-width="1.5" fill="none" /> <path class="circuit-path" d="M0 600 H200 V400 H500 V500 H800 V350 H1200" stroke="#6339ff" stroke-width="1.5" fill="none" /> <path class="circuit-path" d="M300 0 V250 H700 V150 H1000 V400" stroke="#a855f7" stroke-width="1" fill="none" /> <path class="circuit-path" d="M600 800 V500 H400 V600 H100 V450" stroke="#00d2ff" stroke-width="1" fill="none" /> <path class="circuit-path" d="M900 800 V600 H1100 V300 H950 V200" stroke="#6339ff" stroke-width="1" fill="none" /> <!-- Nodes --> <circle cx="300" cy="200" r="4" fill="#00d2ff" opacity="0.6" /> <circle cx="600" cy="300" r="4" fill="#a855f7" opacity="0.6" /> <circle cx="900" cy="150" r="3" fill="#00d2ff" opacity="0.5" /> <circle cx="500" cy="500" r="4" fill="#6339ff" opacity="0.6" /> <circle cx="700" cy="150" r="3" fill="#a855f7" opacity="0.5" />
+   </svg>
+  </div><!-- Particles container -->
+  <div id="particles"></div>
+  <main class="page-wrapper">
+   <div class="content">
+    <!-- Avatar -->
+    <div class="avatar-ring">
+     <div class="avatar-inner">
+      <span class="avatar-initials" id="avatar-initials">K</span>
+     </div>
+    </div><!-- Name block -->
+    <div class="name-block">
+     <div class="student-name" id="student-name">
+      Maxwell
+     </div><span class="role-badge">Engineering Student</span>
+     <p class="tagline" id="tagline">Innovating the future through technology</p>
+    </div><!-- About -->
+    <div class="about-card">
+     <p class="about-text" id="about-text">Passionate about building intelligent systems and solving real-world problems through engineering and innovation. Turning ideas into impact, one line of code at a time.</p>
+    </div><!-- Social Links -->
+    <div class="social-section">
+     <!-- TikTok --> <a href="#" id="tiktok-link" class="social-card card-tiktok" target="_blank" rel="noopener noreferrer">
+      <div class="icon-wrap icon-tiktok">
+       <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.54V6.79a4.85 4.85 0 01-1.02-.1z" fill="#00F2EA" /> <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.54V6.79a4.85 4.85 0 01-1.02-.1z" fill="#FE2C55" opacity="0.5" />
+       </svg>
+      </div>
+      <div class="card-info">
+       <div class="card-platform">
+        TikTok
+       </div>
+       <div class="card-handle">
+        @maxwell.engineers
+       </div>
+      </div>
+      <svg class="card-arrow" width="18" height="18" fill="none" viewbox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+      </svg></a> <!-- Instagram --> <a href="#" id="instagram-link" class="social-card card-instagram" target="_blank" rel="noopener noreferrer">
+      <div class="icon-wrap icon-instagram">
+       <svg width="24" height="24" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+         <lineargradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#f09433" />
+          <stop offset="25%" style="stop-color:#e6683c" />
+          <stop offset="50%" style="stop-color:#dc2743" />
+          <stop offset="75%" style="stop-color:#cc2366" />
+          <stop offset="100%" style="stop-color:#bc1888" />
+         </lineargradient>
+        </defs> <rect x="2" y="2" width="20" height="20" rx="5" fill="url(#ig-grad)" opacity="0.9" /> <circle cx="12" cy="12" r="4.5" fill="none" stroke="white" stroke-width="1.8" /> <circle cx="17" cy="7" r="1.2" fill="white" />
+       </svg>
+      </div>
+      <div class="card-info">
+       <div class="card-platform">
+        Instagram
+       </div>
+       <div class="card-handle">
+        @maxwell.engineers
+       </div>
+      </div>
+      <svg class="card-arrow" width="18" height="18" fill="none" viewbox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+      </svg></a> <!-- LinkedIn --> <a href="#" id="linkedin-link" class="social-card card-linkedin" target="_blank" rel="noopener noreferrer">
+      <div class="icon-wrap icon-linkedin">
+       <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="2" y="2" width="20" height="20" rx="4" fill="#0A66C2" /> <path d="M7 10h2v7H7v-7zm1-3a1.2 1.2 0 110 2.4A1.2 1.2 0 018 7zm4 3h1.9v1h.03c.27-.5.93-1.1 1.97-1.1 2.1 0 2.5 1.4 2.5 3.2V17h-2v-3.5c0-.83-.02-1.9-1.16-1.9-1.16 0-1.34.9-1.34 1.84V17H12v-7z" fill="white" />
+       </svg>
+      </div>
+      <div class="card-info">
+       <div class="card-platform">
+        LinkedIn
+       </div>
+       <div class="card-handle">
+        Maxwell Engineering
+       </div>
+      </div>
+      <svg class="card-arrow" width="18" height="18" fill="none" viewbox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+      </svg></a>
+    </div>
+   </div><!-- Footer -->
+   <footer>
+    <div class="footer-divider"></div>
+    <p class="footer-text"><span class="footer-highlight">Connect with me</span> · Built with passion for innovation<br><span style="opacity:0.5; font-size:11px;">© 2025 Maxwell | Engineering Student</span></p>
+   </footer>
+  </main>
+  <script src="script.js"></script>
+  <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9e2704e9611a9330',t:'MTc3NDUzNzE2Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
